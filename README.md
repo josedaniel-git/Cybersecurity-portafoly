@@ -75,8 +75,20 @@ Mi formacion combina fundamentos de soporte TI, redes, respuesta a incidentes, a
 - Resultado: proyecto final orientado a configuracion y seguridad de acceso.
 - Aprendizaje: entender la importancia de identidad y control de acceso en cloud security.
 
+### 6. Networking and Communications Labs
+
+- Problema: implementar y documentar servicios de red empresariales en entornos virtualizados.
+- Herramientas y conceptos: Ubuntu Server, VirtualBox, Asterisk, VoIP, servidor de correo, FTP, diagnostico de red en Windows, OSI y TCP/IP.
+- Evidencia: [Networking and Communications Labs](Cybersecurity%20Projects/8%20-%20Networking%20and%20Communications/README.md).
+- Resultado: documentacion tecnica de laboratorios de redes con evidencias en PDF.
+- Aprendizaje: relacionar infraestructura, servicios, protocolos y diagnostico de red con fundamentos de ciberseguridad, SOC/NOC y soporte TI.
+
 ## Otros entregables
 
+- [VoIP Asterisk Server on Ubuntu](Cybersecurity%20Projects/8%20-%20Networking%20and%20Communications/VoIP%20Asterisk%20Server%20on%20Ubuntu.pdf)
+- [Mail Server on Ubuntu](Cybersecurity%20Projects/8%20-%20Networking%20and%20Communications/Mail%20Server%20on%20Ubuntu.pdf)
+- [FTP Server on Ubuntu](Cybersecurity%20Projects/8%20-%20Networking%20and%20Communications/FTP%20Server%20on%20Ubuntu.pdf)
+- [Windows Network Diagnostics](Cybersecurity%20Projects/8%20-%20Networking%20and%20Communications/Windows%20Network%20Diagnostics.pdf)
 - [Network Hardening Analysis](Cybersecurity%20Projects/2%20-%20Network%20Security/Network%20Hardening%20Analysis.pdf)
 - [Vulnerability Assessment Report](Cybersecurity%20Projects/4%20-%20Assets%20%26%20Threats%20%26%20Vulnerabilities/Vulnerability%20Assessment%20Report.pdf)
 - [Risk Register](Cybersecurity%20Projects/4%20-%20Assets%20%26%20Threats%20%26%20Vulnerabilities/Risk%20Register.pdf)
